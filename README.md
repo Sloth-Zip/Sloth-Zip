@@ -1,8 +1,9 @@
 # Hi, I'm Amaan 👋
 
-I'm learning Human Resources and using GitHub to build my first projects.
+I'm a computer engineering student, building my first projects.
 
 ## 🌱 Currently learning
+- Computer engineering
 - Human Resources
 
 ## 🛠️ Working on
