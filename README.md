@@ -10,6 +10,8 @@ I'm a computer engineering student, building my first projects.
 - Finding a faster way to learn things
 
 ## 📂 Projects
+- [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables
+- [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline
 - [HR Flashcards](https://github.com/Sloth-Zip/hr-flashcards): a small web app for learning HR terms ([try it live](https://sloth-zip.github.io/hr-flashcards/))
 
 ## 📫 Contact
