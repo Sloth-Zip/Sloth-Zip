@@ -21,6 +21,7 @@ C · C++ · JavaScript · HTML · SQL
 - [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables
 - [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline
 - [HR Flashcards](https://github.com/Sloth-Zip/hr-flashcards): a small web app for learning HR terms ([try it live](https://sloth-zip.github.io/hr-flashcards/))
+- [Store Database](https://github.com/Sloth-Zip/store-database): SQL tables and sales queries for a sample store
 
 ## 📫 Contact
 - Email: [amaannaik32@gmail.com](mailto:amaannaik32@gmail.com)
