@@ -1,26 +1,12 @@
-# Hi, I'm Slouth-Zip 👋
+# Hi, I'm Amaan 👋
 
-I'm learning to code and building my first projects.
+I'm learning Human Resources and using GitHub to build my first projects.
 
-### 🌱 Currently learning
-- Human Resources 
+## 🌱 Currently learning
+- Human Resources
 
-### 🛠️ Working on
-- A way learn things the last way
+## 🛠️ Working on
+- Finding a faster way to learn things
 
-### 📫 Contact
-- amaannaik32@gmail.com
-<!--
-**Sloth-Zip/Sloth-Zip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Contact
+- Email: [amaannaik32@gmail.com](mailto:amaannaik32@gmail.com)
