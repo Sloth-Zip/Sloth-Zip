@@ -22,6 +22,7 @@ C · C++ · JavaScript · HTML · SQL
 - [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline
 - [HR Flashcards](https://github.com/Sloth-Zip/hr-flashcards): a small web app for learning HR terms ([try it live](https://sloth-zip.github.io/hr-flashcards/))
 - [Store Database](https://github.com/Sloth-Zip/store-database): SQL tables and sales queries for a sample store
+- [Student Record System](https://github.com/Sloth-Zip/student-record-system): C++ console program to manage student records
 
 ## 📫 Contact
 - Email: [amaannaik32@gmail.com](mailto:amaannaik32@gmail.com)
