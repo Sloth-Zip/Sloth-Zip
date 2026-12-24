@@ -1,11 +1,13 @@
+![Amaan, computer engineering student](banner.svg)
+
 # Hi, I'm Amaan 👋
 
 I'm a first-year computer engineering student, building my first projects.
 
-🌐 **[My portfolio](https://sloth-zip.github.io/)**
+[![Portfolio](https://img.shields.io/badge/My_portfolio-22d3ee?style=for-the-badge)](https://sloth-zip.github.io/) [![Email](https://img.shields.io/badge/Email_me-f472b6?style=for-the-badge)](mailto:amaannaik32@gmail.com)
 
 ## 💻 Skills
-C · C++ · JavaScript · HTML · SQL
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ## 💼 Experience
 - Sales, hashforgamers
