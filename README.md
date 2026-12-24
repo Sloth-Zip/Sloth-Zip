@@ -1,5 +1,15 @@
-## Hi there 👋
+# Hi, I'm Slouth-Zip 👋
 
+I'm learning to code and building my first projects.
+
+### 🌱 Currently learning
+- Human Resources 
+
+### 🛠️ Working on
+- A way learn things the last way
+
+### 📫 Contact
+- amaannaik32@gmail.com
 <!--
 **Sloth-Zip/Sloth-Zip** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
