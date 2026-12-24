@@ -8,5 +8,8 @@ I'm learning Human Resources and using GitHub to build my first projects.
 ## 🛠️ Working on
 - Finding a faster way to learn things
 
+## 📂 Projects
+- [HR Flashcards](https://github.com/Sloth-Zip/hr-flashcards): a small web app for learning HR terms
+
 ## 📫 Contact
 - Email: [amaannaik32@gmail.com](mailto:amaannaik32@gmail.com)
