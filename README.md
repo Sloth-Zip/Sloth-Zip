@@ -20,6 +20,7 @@ I'm a first-year computer engineering student, building my first projects.
 - Finding a faster way to learn things
 
 ## 📂 Projects
+- [Name Art](https://sloth-zip.github.io/name-art/): my name in many scripts, as a picture
 - [Air Draw](https://github.com/Sloth-Zip/air-draw): draw in the air with your finger using AI hand tracking ([try it live](https://sloth-zip.github.io/air-draw/))
 - [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables
 - [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline
