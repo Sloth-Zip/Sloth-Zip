@@ -2,6 +2,8 @@
 
 I'm a computer engineering student, building my first projects.
 
+🌐 **[My portfolio](https://sloth-zip.github.io/)**
+
 ## 🌱 Currently learning
 - Computer engineering
 - Human Resources
