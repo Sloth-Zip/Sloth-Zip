@@ -28,6 +28,7 @@ I'm a first-year computer engineering student, building my first projects.
 - [Store Database](https://github.com/Sloth-Zip/store-database): SQL tables and sales queries for a sample store
 - [Student Record System](https://github.com/Sloth-Zip/student-record-system): C++ console program to manage student records
 - [Snake Game](https://github.com/Sloth-Zip/snake-game): the classic game in Python
+- [Free Games Alert](https://github.com/Sloth-Zip/free-games-alert): a daily list of free PC games, built with Python and GitHub Actions
 
 ## 📫 Contact
 - Email: [amaannaik32@gmail.com](mailto:amaannaik32@gmail.com)
