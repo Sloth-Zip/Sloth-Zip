@@ -1,8 +1,14 @@
 # Hi, I'm Amaan 👋
 
-I'm a computer engineering student, building my first projects.
+I'm a first-year computer engineering student, building my first projects.
 
 🌐 **[My portfolio](https://sloth-zip.github.io/)**
+
+## 💻 Skills
+C · C++ · JavaScript · HTML · SQL
+
+## 💼 Experience
+- Sales, hashforgamers
 
 ## 🌱 Currently learning
 - Computer engineering
