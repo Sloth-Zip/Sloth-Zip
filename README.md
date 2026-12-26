@@ -4,20 +4,20 @@
 
 I'm a first-year computer engineering student, building my first projects.
 
-[![Portfolio](https://img.shields.io/badge/My_portfolio-22d3ee?style=for-the-badge)](https://sloth-zip.github.io/) [![Email](https://img.shields.io/badge/Email_me-f472b6?style=for-the-badge)](mailto:amaannaik32@gmail.com)
+[![Portfolio](https://img.shields.io/badge/My_portfolio-22d3ee?style=for-the-badge)](https://sloth-zip.github.io/) [![Resume](https://img.shields.io/badge/Resume_PDF-a78bfa?style=for-the-badge)](https://sloth-zip.github.io/Amaan-Naik-Resume.pdf) [![Email](https://img.shields.io/badge/Email_me-f472b6?style=for-the-badge)](mailto:amaannaik32@gmail.com)
 
 ## ⭐ Featured
 <table><tr>
-<td align="center"><a href="https://sloth-zip.github.io/name-art/"><img src="https://sloth-zip.github.io/previews/name-art.jpg" width="290" alt="Preview of Name Art"></a><br><b>Name Art</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/quantum-circuit-lab/"><img src="https://sloth-zip.github.io/previews/quantum-lab.jpg" width="290" alt="Preview of Quantum Circuit Lab"></a><br><b>Quantum Circuit Lab</b></td>
 <td align="center"><a href="https://sloth-zip.github.io/air-draw/"><img src="https://sloth-zip.github.io/previews/air-draw.jpg" width="290" alt="Preview of Air Draw"></a><br><b>Air Draw</b></td>
-<td align="center"><a href="https://sloth-zip.github.io/logic-gate-simulator/"><img src="https://sloth-zip.github.io/previews/logic-gate-simulator.jpg" width="290" alt="Preview of Logic Gate Simulator"></a><br><b>Logic Gate Simulator</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/name-art/"><img src="https://sloth-zip.github.io/previews/name-art.jpg" width="290" alt="Preview of Name Art"></a><br><b>Name Art</b></td>
 </tr></table>
 
 ## 💻 Skills
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 ## 💼 Experience
-- Sales, hashforgamers
+- Sales, hashforgamers (June 2025 to February 2026): signed up 4 gaming cafe branches to join the booking app
 
 ## 🌱 Currently learning
 - Computer engineering
@@ -27,6 +27,7 @@ I'm a first-year computer engineering student, building my first projects.
 - Finding a faster way to learn things
 
 ## 📂 Projects
+- [Quantum Circuit Lab](https://github.com/Sloth-Zip/quantum-circuit-lab): build quantum circuits and watch qubits, Bloch spheres and measurements update live ([try it live](https://sloth-zip.github.io/quantum-circuit-lab/))
 - [Name Art](https://sloth-zip.github.io/name-art/): my name in many scripts, as a picture
 - [Air Draw](https://github.com/Sloth-Zip/air-draw): draw in the air with your finger using AI hand tracking ([try it live](https://sloth-zip.github.io/air-draw/))
 - [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables
