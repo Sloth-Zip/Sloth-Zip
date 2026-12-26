@@ -6,6 +6,13 @@ I'm a first-year computer engineering student, building my first projects.
 
 [![Portfolio](https://img.shields.io/badge/My_portfolio-22d3ee?style=for-the-badge)](https://sloth-zip.github.io/) [![Email](https://img.shields.io/badge/Email_me-f472b6?style=for-the-badge)](mailto:amaannaik32@gmail.com)
 
+## ⭐ Featured
+<table><tr>
+<td align="center"><a href="https://sloth-zip.github.io/name-art/"><img src="https://sloth-zip.github.io/previews/name-art.jpg" width="290" alt="Preview of Name Art"></a><br><b>Name Art</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/air-draw/"><img src="https://sloth-zip.github.io/previews/air-draw.jpg" width="290" alt="Preview of Air Draw"></a><br><b>Air Draw</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/logic-gate-simulator/"><img src="https://sloth-zip.github.io/previews/logic-gate-simulator.jpg" width="290" alt="Preview of Logic Gate Simulator"></a><br><b>Logic Gate Simulator</b></td>
+</tr></table>
+
 ## 💻 Skills
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
