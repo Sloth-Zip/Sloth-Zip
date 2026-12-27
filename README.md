@@ -4,13 +4,14 @@
 
 I'm a first-year computer engineering student, building my first projects.
 
-[![Portfolio](https://img.shields.io/badge/My_portfolio-22d3ee?style=for-the-badge)](https://sloth-zip.github.io/) [![Resume](https://img.shields.io/badge/Resume_PDF-a78bfa?style=for-the-badge)](https://sloth-zip.github.io/Amaan-Naik-Resume.pdf) [![Email](https://img.shields.io/badge/Email_me-f472b6?style=for-the-badge)](mailto:amaannaik32@gmail.com)
+[![Portfolio](https://img.shields.io/badge/My_portfolio-c4a6ff?style=for-the-badge)](https://sloth-zip.github.io/) [![Resume](https://img.shields.io/badge/Resume_PDF-8b5cf6?style=for-the-badge)](https://sloth-zip.github.io/Amaan-Naik-Resume.pdf) [![Email](https://img.shields.io/badge/Email_me-ff4fa3?style=for-the-badge)](mailto:amaannaik32@gmail.com)
 
 ## ⭐ Featured
 <table><tr>
-<td align="center"><a href="https://sloth-zip.github.io/quantum-circuit-lab/"><img src="https://sloth-zip.github.io/previews/quantum-lab.jpg" width="290" alt="Preview of Quantum Circuit Lab"></a><br><b>Quantum Circuit Lab</b></td>
-<td align="center"><a href="https://sloth-zip.github.io/air-draw/"><img src="https://sloth-zip.github.io/previews/air-draw.jpg" width="290" alt="Preview of Air Draw"></a><br><b>Air Draw</b></td>
-<td align="center"><a href="https://sloth-zip.github.io/name-art/"><img src="https://sloth-zip.github.io/previews/name-art.jpg" width="290" alt="Preview of Name Art"></a><br><b>Name Art</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/quantum-circuit-lab/"><img src="https://sloth-zip.github.io/previews/quantum-lab.jpg" width="215" alt="Preview of Quantum Circuit Lab"></a><br><b>Quantum Circuit Lab</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/air-draw/"><img src="https://sloth-zip.github.io/previews/air-draw.jpg" width="215" alt="Preview of Air Draw"></a><br><b>Air Draw</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/name-art/"><img src="https://sloth-zip.github.io/previews/name-art.jpg" width="215" alt="Preview of Name Art"></a><br><b>Name Art</b></td>
+<td align="center"><a href="https://sloth-zip.github.io/live-location-tracer/"><img src="https://sloth-zip.github.io/previews/live-location-tracer.jpg" width="215" alt="Preview of Live Location Tracer"></a><br><b>Location Tracer</b></td>
 </tr></table>
 
 ## 💻 Skills
@@ -28,10 +29,11 @@ I'm a first-year computer engineering student, building my first projects.
 
 ## 📂 Projects
 - [Quantum Circuit Lab](https://github.com/Sloth-Zip/quantum-circuit-lab): build quantum circuits and watch qubits, Bloch spheres and measurements update live ([try it live](https://sloth-zip.github.io/quantum-circuit-lab/))
-- [Name Art](https://sloth-zip.github.io/name-art/): my name in many scripts, as a picture
+- [Name Art](https://sloth-zip.github.io/name-art/): a rose, a butterfly and more, drawn with my name in many scripts
 - [Air Draw](https://github.com/Sloth-Zip/air-draw): draw in the air with your finger using AI hand tracking ([try it live](https://sloth-zip.github.io/air-draw/))
-- [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables
-- [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline
+- [Live Location Tracer](https://github.com/Sloth-Zip/live-location-tracer): record your own route with a live trail, distance and speed ([try it live](https://sloth-zip.github.io/live-location-tracer/))
+- [Logic Gate Simulator](https://github.com/Sloth-Zip/logic-gate-simulator): logic gates, adders and truth tables ([try it live](https://sloth-zip.github.io/logic-gate-simulator/))
+- [CPU Scheduler Visualizer](https://github.com/Sloth-Zip/cpu-scheduler): compares CPU scheduling methods on a timeline ([try it live](https://sloth-zip.github.io/cpu-scheduler/))
 - [HR Flashcards](https://github.com/Sloth-Zip/hr-flashcards): a small web app for learning HR terms ([try it live](https://sloth-zip.github.io/hr-flashcards/))
 - [Store Database](https://github.com/Sloth-Zip/store-database): SQL tables and sales queries for a sample store
 - [Student Record System](https://github.com/Sloth-Zip/student-record-system): C++ console program to manage student records
