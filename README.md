@@ -30,6 +30,7 @@ I'm a first-year computer engineering student, building my first projects.
 ## 📂 Projects
 - [Quantum Circuit Lab](https://github.com/Sloth-Zip/quantum-circuit-lab): build quantum circuits and watch qubits, Bloch spheres and measurements update live ([try it live](https://sloth-zip.github.io/quantum-circuit-lab/))
 - [Name Art](https://sloth-zip.github.io/name-art/): a rose, a butterfly and more, drawn with my name in many scripts
+- [World Briefing](https://github.com/Sloth-Zip/Geopolitical-advice): world news collected and sorted by itself ([read it](https://sloth-zip.github.io/Geopolitical-advice/))
 - [Planner Agent](https://github.com/Sloth-Zip/Sloth-Zip.github.io/tree/main/planner-agent): turns a goal into tasks and a timetable ([try it live](https://sloth-zip.github.io/planner-agent/))
 - [Air Draw](https://github.com/Sloth-Zip/air-draw): draw in the air with your finger using AI hand tracking ([try it live](https://sloth-zip.github.io/air-draw/))
 - [Live Location Tracer](https://github.com/Sloth-Zip/live-location-tracer): record your own route with a live trail, distance and speed ([try it live](https://sloth-zip.github.io/live-location-tracer/))
