@@ -4,7 +4,7 @@
 
 I'm a first-year computer engineering student, building my first projects.
 
-[![Portfolio](https://img.shields.io/badge/My_portfolio-c4a6ff?style=for-the-badge)](https://sloth-zip.github.io/) [![Resume](https://img.shields.io/badge/Resume_PDF-8b5cf6?style=for-the-badge)](https://sloth-zip.github.io/Amaan-Naik-Resume.pdf) [![Email](https://img.shields.io/badge/Email_me-ff4fa3?style=for-the-badge)](mailto:amaannaik32@gmail.com)
+[![Portfolio](https://img.shields.io/badge/My_portfolio-e6e6e6?style=for-the-badge)](https://sloth-zip.github.io/) [![Resume](https://img.shields.io/badge/Resume_PDF-4a4a4a?style=for-the-badge)](https://sloth-zip.github.io/Amaan-Naik-Resume.pdf) [![Blog](https://img.shields.io/badge/My_blog-222222?style=for-the-badge)](https://sloth-zip.github.io/blog/) [![World Briefing](https://img.shields.io/badge/World_Briefing-222222?style=for-the-badge)](https://sloth-zip.github.io/Geopolitical-advice/) [![Email](https://img.shields.io/badge/Email_me-a3121f?style=for-the-badge)](mailto:amaannaik32@gmail.com)
 
 ## ⭐ Featured
 <table><tr>
