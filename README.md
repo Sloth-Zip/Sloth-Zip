@@ -23,6 +23,7 @@ I'm a first-year computer engineering student, building my first projects.
 ## 🌱 Currently learning
 - Computer engineering
 - Human Resources
+- Marketing
 
 ## 🛠️ Working on
 - Finding a faster way to learn things
